@@ -1,11 +1,11 @@
 These resources can be used when we are going to implement something in Android or when we are implementing and have a problem.
 
-##Tutorials
+#### Tutorials
 Name and link | Notes
 --- | ---
 [Vogella Android Tutorials](http://www.vogella.com/tutorials/android.html) | <-----
 
-##Blogs
+#### Blogs
 Name and link | Notes
 --- | ---
 [Android Developers on Google+](http://plus.google.com/+AndroidDevelopers/posts) | 
@@ -13,7 +13,7 @@ Name and link | Notes
 [Android Design Patterns](http://www.androiddesignpatterns.com/) | *Understanding*
 [CommonsWare blog](http://commonsware.com/blog/) |
 
-##Books and sites
+#### Books and sites
 Name and link | Levels | Notes
 --- | --- | ---
 [Tuts+ Android SDK](http://code.tutsplus.com/categories/android-sdk) | Understanding |
@@ -25,7 +25,7 @@ Name and link | Levels | Notes
 [Developer: API Guides](http://developer.android.com/guide/index.html) | Understanding |
 [Developer: Reference](http://developer.android.com/reference/packages.html) | Understanding | Javadoc
 
-##Example Apps
+#### Example Apps
 Name and link | Notes
 --- | ---
 [Google IO app](http://code.google.com/p/iosched/source/browse/android/src/main/java/com/google/android/apps/iosched/) | Recommended by Alex Lockwood
@@ -33,7 +33,7 @@ Name and link | Notes
 [Developer: Samples](http://developer.android.com/samples/index.html) | Implementing
 [F-Droid](https://f-droid.org/) | Implementing
 
-##Unsorted
+#### Unsorted
 
 http://developer.android.com/guide/faq/commontasks.html
 
